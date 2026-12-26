@@ -18,7 +18,7 @@ Spring boot Admin的ui是真的好看，可是它却令人又爱又恨，Server 
 
 ## [Gitee](https://gitee.com/ffch/SpringBootMonitor)
 ## [Github](https://github.com/ffch/spring-boot-monitor)
-## [Get Started](https://www.pomit.cn/SpringBootMonitor/)
+## [Get Started](https://www.airuntime.cn/SpringBootMonitor/)
 
 ## 主要功能
 
@@ -46,7 +46,7 @@ v0.0.4：
 jar包已经上传到maven中央仓库。
 https://search.maven.org/search?q=spring-boot-monitor ，groupId为cn.pomit。
 
-[使用文档地址](https://www.pomit.cn/SpringBootMonitor)
+[使用文档地址](https://www.airuntime.cn/SpringBootMonitor)
 
 ### maven依赖
 
@@ -96,7 +96,7 @@ spring.boot.monitor.salt=pomit
 
 其中，spring.boot.monitor.salt为可选参数，不配做默认值是pomit；spring.boot.monitor.username和spring.boot.monitor.password其中一个不配置，则**默认为不进行访问控制。**
 
-## [Get-Started](https://www.pomit.cn/SpringBootMonitor)
+## [Get-Started](https://www.airuntime.cn/SpringBootMonitor)
 
 ## 版权声明
 spring-boot-monitor使用 Apache License 2.0 协议.
@@ -105,7 +105,7 @@ spring-boot-monitor使用 Apache License 2.0 协议.
       
    作者博客：https://blog.csdn.net/feiyangtianyao
   
-  个人网站：https://www.pomit.cn
+  个人网站：https://www.airuntime.cn
  
    作者邮箱： fufeixiaoyu@163.com
 
